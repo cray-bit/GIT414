@@ -1,0 +1,153 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* STYLES */ 
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+    line-height: 1.5;
+}
+
+nav {
+    padding: 1rem;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    padding: 0;
+}
+
+nav li {
+    background-color: white;
+    max-width: fit-content;
+    padding: 0.5rem;
+    border-radius: 15px;
+    margin: 0;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: blueviolet;
+    font-style: italic;
+}
+
+section {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    max-height: fit-content;
+}
+
+h2 {
+    font-size: 1.25rem;
+    font-style: italic;
+    margin: 0.5rem 0;
+}
+
+p {
+    margin: 1rem 0;
+}
+
+#art img,
+#photos img {
+    display: inline-block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 50px;
+    margin: 1rem;
+}
+
+footer {
+    font-size: 0.75rem;
+    text-align: center;
+    font-style: italic;
+}
+
+/* MEDIUM */
+
+@media (min-width: 768px) {
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+}
+
+/* LARGE */
+
+@media (min-width: 1024px) {
+    main {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+}
+
+/* XLARGE */
+
+@media (min-width: 1400px) {
+    main {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+}
